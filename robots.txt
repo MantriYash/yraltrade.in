@@ -1,0 +1,6 @@
+# YRAL Trade: allow all search engines and AI search crawlers
+User-agent: *
+Allow: /
+Disallow: /tools/
+
+Sitemap: https://yraltrade.com/sitemap.xml

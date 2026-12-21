@@ -1,0 +1,60 @@
+{
+  "_help": "Each project is one block between { }. Copy the block named 'TEMPLATE' (it has hidden:true), paste it after the last project (add a comma between blocks), change the text and remove the hidden line. Image paths start with images/projects/ or can be a full https:// link.",
+  "projects": [
+    {
+      "id": "petrol-pumps-overview",
+      "category": "Petrol pump",
+      "title": "IOCL and HP petrol pump installations (overview)",
+      "location": "Rajasthan",
+      "capacityKw": 1000,
+      "capacityLabel": "1 MW+ combined",
+      "status": "",
+      "description": "More than 80 solar installations at petrol pumps associated with Indian Oil Corporation Limited (IOCL) and Hindustan Petroleum (HP). Individual pump projects will be listed here.",
+      "media": []
+    },
+    {
+      "id": "mayo-college-ajmer",
+      "category": "Institutional",
+      "title": "Mayo College solar hybrid system",
+      "location": "Ajmer",
+      "capacityKw": 250,
+      "capacityLabel": "250 kW",
+      "status": "",
+      "description": "Institutional solar hybrid system at Mayo College, Ajmer, Rajasthan.",
+      "media": [
+        {"type": "image", "src": "images/projects/mayo-college-solar-hybrid-ajmer.webp", "alt": "Aerial view of rooftop solar panels installed by YRAL Trade at Mayo College, Ajmer"}
+      ]
+    },
+    {
+      "id": "ground-mounted-ajmer-750kw",
+      "category": "Ground-mounted",
+      "title": "Ground-mounted solar project, Ajmer district",
+      "location": "Ajmer",
+      "capacityKw": 750,
+      "capacityLabel": "750 kW",
+      "status": "Progress photos",
+      "description": "Ground-mounted solar project in Ajmer district, Rajasthan, with site and progress photographs and video.",
+      "media": [
+        {"type": "video", "src": "videos/ground-mounted-progress.mp4", "poster": "images/projects/ground-mounted-progress-poster.webp", "alt": "Progress video of the ground-mounted solar project in Ajmer district"},
+        {"type": "image", "src": "images/projects/ground-mounted-solar-ajmer-1.webp", "alt": "Ground-mounted solar structures under construction beside a completed solar array"},
+        {"type": "image", "src": "images/projects/ground-mounted-solar-ajmer-2.webp", "alt": "Transformer and electrical works at the ground-mounted solar site"},
+        {"type": "image", "src": "images/projects/solar-farm-image-1.webp", "alt": "Rows of ground-mounted solar panels"},
+        {"type": "image", "src": "images/projects/solar-farm-image-2.webp", "alt": "Large ground-mounted solar power plant array"}
+      ]
+    },
+    {
+      "id": "TEMPLATE",
+      "hidden": true,
+      "category": "Petrol pump",
+      "title": "HP petrol pump, Beawar (example)",
+      "location": "Beawar",
+      "capacityKw": 12,
+      "capacityLabel": "12 kW",
+      "status": "Completed",
+      "description": "Write one or two lines about the project here.",
+      "media": [
+        {"type": "image", "src": "images/projects/hp-beawar-1.webp", "alt": "Solar panels on the roof of the HP petrol pump in Beawar"}
+      ]
+    }
+  ]
+}
