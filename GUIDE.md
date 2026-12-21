@@ -35,13 +35,13 @@ You can also send me the file and tell me what to change.
 ## 5. Hosting on GitHub Pages, HTTPS and the domain
 1. Create a GitHub repository and upload **everything** in this folder (keep the folder structure; `.nojekyll` must be included).
 2. Settings > Pages > deploy from branch `main`, folder `/ (root)`.
-3. Custom domain: enter `yraltrade.com`, then at your domain registrar add the DNS records GitHub shows (four A records and a `www` CNAME).
+3. Custom domain: enter `yraltrade.in`, then at your domain registrar add the DNS records GitHub shows (four A records and a `www` CNAME).
 4. When GitHub finishes the certificate, tick **Enforce HTTPS**. The page also carries an upgrade-insecure-requests rule.
-5. Choose one address (`https://yraltrade.com/`) and redirect `www` to it. All canonical tags already use this address.
+5. Choose one address (`https://yraltrade.in/`) and redirect `www` to it. All canonical tags already use this address.
 
 ## 6. Google Search Console (best setup)
-1. Go to search.google.com/search-console > Add property > **Domain** > `yraltrade.com`. Add the TXT record it gives you at your registrar. This covers http, https and www together.
-2. Sitemaps > submit `https://yraltrade.com/sitemap.xml`.
+1. Go to search.google.com/search-console > Add property > **Domain** > `yraltrade.in`. Add the TXT record it gives you at your registrar. This covers http, https and www together.
+2. Sitemaps > submit `https://yraltrade.in/sitemap.xml`.
 3. URL Inspection > paste the home page address > Request indexing.
 4. Check Pages (indexing), Core Web Vitals and Performance after 1 to 2 weeks. Watch which searches bring clicks.
 5. Add `trade.yral@gmail.com` and your team as users under Settings > Users and permissions.

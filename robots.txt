@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow: /tools/
 
-Sitemap: https://yraltrade.com/sitemap.xml
+Sitemap: https://yraltrade.in/sitemap.xml
